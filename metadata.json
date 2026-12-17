@@ -1,0 +1,6 @@
+{
+  "name": "NETPULSE AI",
+  "description": "Production-grade intelligent network diagnostics, monitoring, optimization, and automated recovery command center for Windows and mobile PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
